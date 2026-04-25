@@ -11,5 +11,4 @@ protocol TaskRepositoryProtocol {
    func add( _ userName: String)
    func delete(_ model: TaskModel)
    func edit(_ model: TaskModel, newName: String)
-    
 }

@@ -8,20 +8,14 @@
 import SwiftUI
 import SwiftData
 
-
-
-
 @main
 struct Swiftdata_usage_projectApp: App {
    
     var body: some Scene {
         WindowGroup {
            RootView()
-                
-
         }
         
         .modelContainer(for: [TaskModel.self])
-       
     }
 }

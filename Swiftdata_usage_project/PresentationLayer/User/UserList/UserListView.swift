@@ -25,15 +25,10 @@ struct UserListView: View {
                 Spacer()
                 Button("  Add new User  ") {
                     
-                 
                     viewModel.addUser("Gagan")
                   
                 }.background(.red)
                     .cornerRadius(10)
-                
-                
-               
-                
               
             }.background(.gray)
             

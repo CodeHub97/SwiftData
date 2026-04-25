@@ -10,7 +10,7 @@ import Foundation
 enum AppRoutes: Hashable {
    case UserList
    case userDetails(id: Int)
-    case editUser(id: Int)
+   case editUser(id: Int)
     
     var title: String {
         switch self {
